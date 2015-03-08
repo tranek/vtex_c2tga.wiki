@@ -31,6 +31,7 @@
 * x bytes: fallback texture bits
 
 ## Raw Binary Data
+* Starts immediately after the DATA block.
 * Organized consecutively by mip level, largest number (smallest in size) to smallest number (largest in size).
 * Mip level 0 (largest mip image size) is listed last with its last byte being the last byte in the vtex_c file. This is the mip level that is extracted to the .tga file.
 * Each mip level can have multiple images depending on the texture depth and if it is a cubemap or not.
