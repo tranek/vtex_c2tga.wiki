@@ -29,3 +29,10 @@
 * 4 bytes: texture reflectivity
 * 15 bytes: ???
 * x bytes: fallback texture bits
+
+## Raw Binary Data
+* Organized consecutively by mip level, largest number (smallest in size) to smallest number (largest in size).
+* Mip level 0 (largest mip level) is listed last with its last byte being the last byte in the vtex_c file.
+* Each mip level can have multiple images depending on the texture depth and if it is a cubemap or not.
+* Each image is stored as DXT1 or DXT5 (so far) raw binary data with no DDS/DXT headers.
+* Normal maps are stored in DXT5-nm format.
