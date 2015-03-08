@@ -19,3 +19,13 @@
 * After DATA: Raw binary data. Image data in the case of vtex_c.
 
 ## Block: DATA
+* 2 bytes: texture width
+* 2 bytes: texture height
+* 2 bytes: texture depth
+* 1 byte: texture format
+* 1 byte: mip count
+* 6 bytes: ???
+* 8 bytes: texture flags
+* 4 bytes: texture reflectivity
+* 15 bytes: ???
+* x bytes: fallback texture bits
