@@ -32,7 +32,7 @@
 
 ## Raw Binary Data
 * Organized consecutively by mip level, largest number (smallest in size) to smallest number (largest in size).
-* Mip level 0 (largest mip level) is listed last with its last byte being the last byte in the vtex_c file.
+* Mip level 0 (largest mip image size) is listed last with its last byte being the last byte in the vtex_c file. This is the mip level that is extracted to the .tga file.
 * Each mip level can have multiple images depending on the texture depth and if it is a cubemap or not.
 * Each image is stored as DXT1 or DXT5 (so far) raw binary data with no DDS/DXT headers.
-* Normal maps are stored in DXT5-nm format.
+* Normal maps are stored in DXT5-nm format with the Red channel in the Alpha channel, the Blue channel removed, and the Green channel unchanged. The Blue channel will need to be recomputed at run-time in the pixel shader.
