@@ -12,7 +12,7 @@
 * 4 bytes: length of block
 
 ## Block Types
-* RERL: ?
+* RERL: Lists external and deferred resources by ID. Not typically used in vtex_c files.
 * REDI: Resource Edit Info Block. Seems to be stuff related to how the file was compiled.
 * NTRO: Resource Introspection Manifest. This block holds the keys for the DATA block's values.
 * DATA: The data values.
