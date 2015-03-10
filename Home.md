@@ -1,7 +1,7 @@
 # vtex_c File Structure
 ## Headers
 ### Main File
-* 4 bytes: header description
+* 4 bytes: size of entire file
 * 4 bytes: header version
 * 4 bytes: ?
 * 4 bytes: number of blocks
